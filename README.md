@@ -158,11 +158,11 @@ Instead of writing everything at once and debugging integration chaos, the firmw
 
 | Stage | PlatformIO Env | Source Rig | What Was Verified |
 |-------|----------------|------------|-------------------|
-| **Stage 1** | `facetest` | [`test_face/face_demo.cpp`](test_face/face_demo.cpp) | Parametric renderer, all 19 emotions, smooth interpolation, 48–50 FPS |
-| **Stage 2** | `animtest` | [`test_anim/anim_demo.cpp`](test_anim/anim_demo.cpp) | Animation engine, all 60 animations (`auto`), calm idle scheduler (`manual`), mirroring |
-| **Stage 3** | `touchtest` | [`test_touch/touch_demo.cpp`](test_touch/touch_demo.cpp) | Capacitive touch calibration, debounce/hysteresis, event queue, buzzer `GPIO43` silence |
-| **Stage 4** | `imutest` | [`test_imu/imu_demo.cpp`](test_imu/imu_demo.cpp) | `MpuDriver` multi-chip probe, tilt/shake/impact/free-fall separation |
-| **Stage 5** | `statetest` | [`test_state/state_demo.cpp`](test_state/state_demo.cpp) | Full `RobotRuntime` state machine + `FAST_TIMEOUTS` (sleep/wake over serial) |
+| **Stage 1** | `facetest` | [`tests/test_face/face_demo.cpp`](tests/test_face/face_demo.cpp) | Parametric renderer, all 19 emotions, smooth interpolation, 48–50 FPS |
+| **Stage 2** | `animtest` | [`tests/test_anim/anim_demo.cpp`](tests/test_anim/anim_demo.cpp) | Animation engine, all 60 animations (`auto`), calm idle scheduler (`manual`), mirroring |
+| **Stage 3** | `touchtest` | [`tests/test_touch/touch_demo.cpp`](tests/test_touch/touch_demo.cpp) | Capacitive touch calibration, debounce/hysteresis, event queue, buzzer `GPIO43` silence |
+| **Stage 4** | `imutest` | [`tests/test_imu/imu_demo.cpp`](tests/test_imu/imu_demo.cpp) | `MpuDriver` multi-chip probe, tilt/shake/impact/free-fall separation |
+| **Stage 5** | `statetest` | [`tests/test_state/state_demo.cpp`](tests/test_state/state_demo.cpp) | Full `RobotRuntime` state machine + `FAST_TIMEOUTS` (sleep/wake over serial) |
 | **Stage 6** | `seeed_xiao_esp32s3` | [`src/main.cpp`](src/main.cpp) | Full firmware with non-blocking Wi-Fi, mDNS, TCP server, and HTTP dashboard |
 
 ### Built-In Hardware Test Mode
@@ -259,11 +259,12 @@ pio run -e statetest -t upload -t monitor
 │   ├── network/               # Wi-Fi, mDNS, TCP line server, ProtocolManager, WebDashboard
 │   ├── robot/                 # EventSystem priority queue, RobotState, RobotRuntime
 │   └── main.cpp               # Deterministic non-blocking boot & main loop
-├── test_face/                 # Stage 1 test rig
-├── test_anim/                 # Stage 2 test rig
-├── test_touch/                # Stage 3 test rig
-├── test_imu/                  # Stage 4 test rig
-├── test_state/                # Stage 5 test rig
+├── tests/
+│   ├── test_face/             # Stage 1 test rig
+│   ├── test_anim/             # Stage 2 test rig
+│   ├── test_touch/            # Stage 3 test rig
+│   ├── test_imu/              # Stage 4 test rig
+│   └── test_state/            # Stage 5 test rig
 └── platformio.ini             # All 6 build environments
 ```
 

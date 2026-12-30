@@ -23,9 +23,9 @@
 
 #include <Arduino.h>
 
-#include "../src/config/RobotConfig.h"
-#include "../src/diagnostics/DiagnosticsManager.h"
-#include "../src/robot/RobotRuntime.h"
+#include "../../src/config/RobotConfig.h"
+#include "../../src/diagnostics/DiagnosticsManager.h"
+#include "../../src/robot/RobotRuntime.h"
 
 static RobotRuntime gRobot;
 static String   gLine;

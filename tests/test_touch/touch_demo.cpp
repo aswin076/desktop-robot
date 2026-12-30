@@ -24,14 +24,14 @@
 
 #include <Arduino.h>
 
-#include "../src/animation/AnimationEngine.h"
-#include "../src/audio/BuzzerManager.h"
-#include "../src/config/RobotConfig.h"
-#include "../src/diagnostics/DiagnosticsManager.h"
-#include "../src/display/DisplayManager.h"
-#include "../src/face/FaceRenderer.h"
-#include "../src/input/TouchManager.h"
-#include "../src/robot/EventSystem.h"
+#include "../../src/animation/AnimationEngine.h"
+#include "../../src/audio/BuzzerManager.h"
+#include "../../src/config/RobotConfig.h"
+#include "../../src/diagnostics/DiagnosticsManager.h"
+#include "../../src/display/DisplayManager.h"
+#include "../../src/face/FaceRenderer.h"
+#include "../../src/input/TouchManager.h"
+#include "../../src/robot/EventSystem.h"
 
 static DisplayManager   gDisplay;
 static FaceRenderer*    gFace = nullptr;

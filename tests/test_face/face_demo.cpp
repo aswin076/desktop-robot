@@ -17,12 +17,12 @@
 
 #include <Arduino.h>
 
-#include "../src/config/RobotConfig.h"
-#include "../src/core/Easing.h"
-#include "../src/diagnostics/DiagnosticsManager.h"
-#include "../src/display/DisplayManager.h"
-#include "../src/face/EmotionLibrary.h"
-#include "../src/face/FaceRenderer.h"
+#include "../../src/config/RobotConfig.h"
+#include "../../src/core/Easing.h"
+#include "../../src/diagnostics/DiagnosticsManager.h"
+#include "../../src/display/DisplayManager.h"
+#include "../../src/face/EmotionLibrary.h"
+#include "../../src/face/FaceRenderer.h"
 
 static DisplayManager gDisplay;
 static FaceRenderer* gFace = nullptr;

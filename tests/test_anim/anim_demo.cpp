@@ -25,11 +25,11 @@
 
 #include <Arduino.h>
 
-#include "../src/animation/AnimationEngine.h"
-#include "../src/config/RobotConfig.h"
-#include "../src/diagnostics/DiagnosticsManager.h"
-#include "../src/display/DisplayManager.h"
-#include "../src/face/FaceRenderer.h"
+#include "../../src/animation/AnimationEngine.h"
+#include "../../src/config/RobotConfig.h"
+#include "../../src/diagnostics/DiagnosticsManager.h"
+#include "../../src/display/DisplayManager.h"
+#include "../../src/face/FaceRenderer.h"
 
 static DisplayManager  gDisplay;
 static FaceRenderer*   gFace = nullptr;
